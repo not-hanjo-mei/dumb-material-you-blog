@@ -1,0 +1,6 @@
+{
+  "title": { "en-US": "Hello World", "zh-CN": "你好，世界", "zh-TW": "你好，世界" },
+  "description": { "en-US": "Welcome to the new blog engine.", "zh-CN": "欢迎使用新的博客引擎。", "zh-TW": "歡迎使用新的博客引擎。" },
+  "date": "1970-01-01",
+  "tags": ["welcome", "update"]
+}

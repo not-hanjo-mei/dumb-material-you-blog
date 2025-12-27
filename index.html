@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Site</title>
+    <link href="https://fonts.googleapis.com/css?family=Google+Sans+Flex:400,500,700&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6750A4;
+            --background: #FFFBFE;
+            --surface: #F3F3FA;
+            --on-surface: #1C1B1F;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #D0BCFF;
+                --background: #141218;
+                --surface: #211F26;
+                --on-surface: #E6E1E5;
+            }
+        }
+        body {
+            font-family: 'Product Sans', sans-serif;
+            margin: 0;
+            background-color: var(--background);
+            color: var(--on-surface);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        h1 { font-weight: 500; margin-bottom: 2rem; }
+        .nav-button {
+            display: inline-flex;
+            align-items: center;
+            padding: 16px 32px;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 28px;
+            font-weight: 700;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        @media (prefers-color-scheme: dark) {
+            .nav-button {
+                color: #381E72; /* On-Primary color for Dark theme */
+            }
+        }
+        .nav-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <h1>Welcome to the Main Site</h1>
+    <a href="blog/index.html" class="nav-button">Enter Blog</a>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
